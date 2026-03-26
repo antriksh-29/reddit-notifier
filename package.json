@@ -1,0 +1,16 @@
+{
+  "name": "reddit-notifier",
+  "version": "1.0.0",
+  "description": "Personal Reddit subreddit monitor with desktop notifications",
+  "main": "index.ts",
+  "scripts": {
+    "start": "npx tsx index.ts"
+  },
+  "dependencies": {
+    "node-notifier": "^10.0.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
